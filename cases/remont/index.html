@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F4F1EA">
+  <title>MONOLITH STUDIO — дизайнерский ремонт квартир под ключ в Москве</title>
+  <meta name="description" content="Дизайн интерьера и ремонт квартир под ключ в Москве и области. Сравните проекты до и после ремонта, рассчитайте бюджет и срок работ.">
+  <link rel="stylesheet" href="../vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M3 12h17M13 5l7 7-7 7"/>
+    </symbol>
+    <symbol id="mark" viewBox="0 0 48 40">
+      <path fill="currentColor" d="M1 39V10L13 1v38H1Zm16 0V10l12-9v38H17Zm16 0V10l12-9v38H33Z"/>
+    </symbol>
+  </svg>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Monolith Studio, наверх">
+        <svg aria-hidden="true"><use href="#mark"/></svg>
+        <span>MONOLITH<small>STUDIO</small></span>
+      </a>
+      <nav id="nav" aria-label="Навигация по странице">
+        <a href="#comparison">До и после</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#projects">Проекты</a>
+        <a href="#process">Этапы</a>
+        <a href="#faq">Вопросы</a>
+        <a class="mobile-contact" href="tel:+74951234567">+7 (495) 123-45-67</a>
+        <a class="btn mobile-contact" href="#calculator">Рассчитать смету</a>
+      </nav>
+      <a class="phone" href="tel:+74951234567">+7 (495) 123-45-67</a>
+      <a class="btn header-cta" href="#calculator">Рассчитать смету
+        <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+      <button class="burger" aria-controls="nav" aria-expanded="false" aria-label="Открыть меню"><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-copy">
+        <div class="hero-text">
+          <p class="eyebrow">Москва и Московская область</p>
+          <h1 id="headline">Дизайнерский<br>ремонт квартир<br><em>под ключ</em></h1>
+          <p class="intro">От первой планировки до расстановки мебели. Берём на себя проект, закупки и все работы на объекте.</p>
+          <div class="actions">
+            <a class="btn" href="#calculator">Рассчитать стоимость
+              <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg>
+            </a>
+            <a class="link" href="#projects">Смотреть проекты
+              <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg>
+            </a>
+          </div>
+        </div>
+        <dl class="facts">
+          <div><dt>Срок по договору</dt><dd><small>от</small> <span data-count>8</span> <small>недель</small></dd></div>
+          <div><dt>Гарантия на работы</dt><dd><span data-count>5</span> <small>лет</small></dd></div>
+          <div><dt>Фиксация сметы</dt><dd><span data-count>100</span>%</dd></div>
+        </dl>
+      </div>
+      <div class="showcase" aria-label="Интерьеры студии" role="region" aria-roledescription="Карусель">
+        <div class="slides" aria-hidden="true">
+          <div class="visual active" data-scene="arch">
+            <img src="assets/hero.jpg" alt="" fetchpriority="high" width="1920" height="1920">
+          </div>
+        </div>
+        <div class="showcase-bar">
+          <div class="slide-count" aria-hidden="true"><span id="current">01</span><i></i>04</div>
+          <p id="slide-title" aria-live="polite" aria-atomic="true"></p>
+          <div class="slide-controls">
+            <button type="button" class="circle" aria-label="Предыдущий интерьер" data-step="-1">
+              <svg class="icon back" aria-hidden="true"><use href="#arrow"/></svg>
+            </button>
+            <button type="button" class="circle" aria-label="Следующий интерьер" data-step="1">
+              <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="comparison" class="section wrap reveal" aria-labelledby="comparison-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">01 / Преображение</p>
+          <h2 id="comparison-title">До и <em>после</em></h2>
+        </div>
+        <div class="comparison-note">
+          <h3>Черновая и чистовая отделка</h3>
+          <p id="drag-tip">Передвиньте разделитель, чтобы сравнить два примера.</p>
+        </div>
+      </div>
+      <div class="compare">
+        <div class="visual" data-scene="gallery">
+          <img src="assets/after.jpg" alt="Светлая гостиная с минималистичной мебелью в тёплых тонах" width="2200" height="1760" loading="lazy">
+        </div>
+        <div class="visual unfinished" data-scene="gallery">
+          <img src="assets/before.jpg" alt="Помещение с белыми стенами и незавершёнными дверными проёмами" width="2200" height="1469" loading="lazy">
+        </div>
+        <span class="tag before">До</span><span class="tag after">После</span>
+        <div class="divider" aria-hidden="true">
+          <span><svg class="icon" viewBox="0 0 32 20"><path d="m10 4-6 6 6 6m12-12 6 6-6 6"/></svg></span>
+        </div>
+        <input type="range" id="split" min="4" max="96" value="50" autocomplete="off" aria-label="Доля интерьера до ремонта" aria-describedby="drag-tip">
+      </div>
+    </section>
+
+    <section id="calculator" class="section calc" aria-labelledby="calc-title">
+      <div class="wrap reveal">
+        <p class="eyebrow">02 / Калькулятор</p>
+        <h2 id="calc-title">Сколько стоит <em>ремонт?</em></h2>
+        <div class="calc-layout">
+          <form id="estimate" autocomplete="off">
+            <div class="area-head">
+              <label for="area">Площадь квартиры</label>
+              <output for="area" id="area-value">76 м²</output>
+            </div>
+            <input id="area" name="area" type="range" min="25" max="180" value="76">
+            <div class="bounds" aria-hidden="true"><span>25 м²</span><span>180 м²</span></div>
+            <fieldset>
+              <legend>Тип жилья</legend>
+              <div class="choices">
+                <label><input type="radio" name="housing" value="new" checked><span>Новостройка</span></label>
+                <label><input type="radio" name="housing" value="resale"><span>Вторичка</span></label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Тариф</legend>
+              <div class="choices tariffs">
+                <label><input type="radio" name="rate" value="cosmetic"><span>Косметический</span></label>
+                <label><input type="radio" name="rate" value="major"><span>Капитальный</span></label>
+                <label><input type="radio" name="rate" value="turnkey" checked><span>Дизайнерский под ключ</span></label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Дополнительные услуги</legend>
+              <div class="extras">
+                <label><input type="checkbox" name="design" checked>Дизайн-проект</label>
+                <label><input type="checkbox" name="supply">Закупка материалов</label>
+                <label><input type="checkbox" name="smart">Умный дом</label>
+              </div>
+            </fieldset>
+          </form>
+          <aside class="result">
+            <div aria-live="polite" aria-atomic="true">
+              <h3>Ориентировочная стоимость</h3>
+              <p class="price" id="total"></p>
+              <dl class="summary">
+                <div><dt>Стоимость за м²</dt><dd id="unit"></dd></div>
+                <div><dt>Срок работ</dt><dd id="duration"></dd></div>
+              </dl>
+            </div>
+            <p class="hint">В расчёт входят работы и выбранные услуги. Материалы, техника и мебель оплачиваются отдельно.</p>
+            <button type="button" class="btn" id="telegram">Получить точную смету в Telegram
+              <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg>
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section wrap" aria-labelledby="projects-title">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">03 / Портфолио</p>
+          <h2 id="projects-title">Наши <em>проекты</em></h2>
+        </div>
+        <div class="filters">
+          <select id="size-filter" aria-label="Фильтр по площади">
+            <option value="all">Любая площадь</option>
+            <option value="small">До 60 м²</option>
+            <option value="medium">60–90 м²</option>
+            <option value="large">Более 90 м²</option>
+          </select>
+          <select id="housing-filter" aria-label="Фильтр по типу жилья">
+            <option value="all">Все типы жилья</option>
+            <option>Новостройка</option>
+            <option>Вторичка</option>
+          </select>
+        </div>
+      </div>
+      <div class="cards"></div>
+      <div class="empty" hidden>
+        <p role="status">Проектов с такими параметрами пока нет.</p>
+        <button type="button" class="link" id="reset">Сбросить фильтры</button>
+      </div>
+    </section>
+
+    <section id="process" class="section process" aria-labelledby="process-title">
+      <div class="wrap reveal">
+        <p class="eyebrow">04 / Этапы работы</p>
+        <h2 id="process-title">От замера <em>до ключей</em></h2>
+        <ol class="timeline">
+          <li><h3>Знакомство</h3><p>Обсуждаем ваши привычки и задачи. На объекте делаем обмеры и проверяем состояние коммуникаций.</p></li>
+          <li><h3>Проект и смета</h3><p>Согласуем планировку, чертежи и материалы. Закрепляем стоимость работы и сроки в договоре.</p></li>
+          <li><h3>Подготовка</h3><p>Организуем поставки, проводим демонтаж и возводим перегородки. Разводим электрику и сантехнику.</p></li>
+          <li><h3>Отделка</h3><p>Выравниваем поверхности, укладываем покрытия, красим стены. Устанавливаем двери, розетки и свет.</p></li>
+          <li><h3>Сдача квартиры</h3><p>Проводим уборку и вместе проверяем результат. Передаём ключи, акты и гарантию на пять лет.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="faq" class="section wrap faq reveal" aria-labelledby="faq-title">
+      <div>
+        <p class="eyebrow">05 / FAQ</p>
+        <h2 id="faq-title">Частые<br> <em>вопросы</em></h2>
+      </div>
+      <div class="questions">
+        <details>
+          <summary>Может ли измениться сумма в договоре?</summary>
+          <div><p>Для согласованного объёма работ сумма фиксируется. Если вы решите изменить проект, заранее посчитаем разницу и оформим дополнительное соглашение до начала новых работ.</p></div>
+        </details>
+        <details>
+          <summary>Можно ли прийти со своим дизайн-проектом?</summary>
+          <div><p>Да. Пришлите планировку, рабочие чертежи и спецификации. Инженер проверит их на объекте, уточнит детали с вашим дизайнером и составит смету.</p></div>
+        </details>
+        <details>
+          <summary>Как устроена оплата?</summary>
+          <div><p>Разбиваем смету на этапы. Каждый этап оплачивается после приёмки по акту. Закупки материалов согласуем отдельно и передаём вам все чеки.</p></div>
+        </details>
+        <details>
+          <summary>Как следить за ремонтом, если я в другом городе?</summary>
+          <div><p>Создадим общий чат с руководителем проекта. Каждую неделю вы будете получать фотографии, видео и план на следующую неделю. Для приёмки этапов организуем видеозвонок.</p></div>
+        </details>
+        <details>
+          <summary>На что распространяется гарантия?</summary>
+          <div><p>Пять лет отвечаем за выполненные нами строительные, монтажные и отделочные работы. Для техники, мебели и материалов действуют условия производителей.</p></div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="contact">
+        <div><p class="eyebrow">Москва и область</p><h2>Обсудим <em>проект?</em></h2></div>
+        <button type="button" class="btn" id="consult">Оставить заявку
+          <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg>
+        </button>
+      </div>
+      <div class="footer-row">
+        <span>© MONOLITH STUDIO</span>
+        <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+        <a class="link" href="#top">Наверх <svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="project" aria-labelledby="project-title">
+    <button class="close" type="button" aria-label="Закрыть"></button>
+    <div class="visual project-cover"></div>
+    <div class="dialog-body">
+      <p class="eyebrow" id="project-type"></p>
+      <h2 id="project-title"></h2>
+      <dl class="project-data">
+        <div><dt>Площадь</dt><dd id="project-area"></dd></div>
+        <div><dt>Срок</dt><dd id="project-time"></dd></div>
+        <div><dt>Бюджет работ</dt><dd id="project-cost"></dd></div>
+      </dl>
+      <p id="project-description"></p>
+      <button class="btn" id="similar" type="button">Обсудить похожий проект <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
+
+  <dialog id="request" aria-labelledby="request-title">
+    <button type="button" class="close" aria-label="Закрыть"></button>
+    <div class="dialog-body">
+      <p class="eyebrow">Monolith Studio</p>
+      <h2 id="request-title"></h2>
+      <form id="lead" novalidate>
+        <p id="context"></p>
+        <label for="phone">Номер телефона</label>
+        <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" maxlength="24" placeholder="+7 (___) ___-__-__" required aria-describedby="phone-error">
+        <p id="phone-error" role="alert"></p>
+        <button class="btn" type="submit">Отправить заявку <svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></button>
+        <p class="demo">Демо-форма. Данные не сохраняются и не отправляются.</p>
+      </form>
+      <div class="success" hidden>
+        <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22"/><path d="m14 25 7 7 14-16"/></svg>
+        <p>Спасибо! В демо-режиме заявка остаётся на этой странице. Звонков и сообщений не будет.</p>
+        <button type="button" class="btn" id="done">Готово</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Декорации видны только до загрузки локальных фотографий. -->
+  <template id="interior">
+    <div class="room" aria-hidden="true">
+      <div class="floor"></div>
+      <div class="opening">
+        <div class="back-wall">
+          <div class="panels"></div><div class="window"></div>
+          <div class="artwork"></div>
+          <div class="light"></div>
+          <div class="console">
+            <div class="books"></div>
+            <div class="vase">
+              <svg viewBox="0 0 160 150" fill="none" stroke="currentColor" aria-hidden="true">
+                <path d="M88 151Q95 76 41 25M83 100Q75 75 13 61M64 82Q40 77 28 92M90 148Q99 65 142 47M103 101Q131 83 152 90M83 151Q78 96 53 89M84 104Q84 82 96 61M63 53Q55 29 60 15"/>
+                <path stroke="none" fill="currentColor" d="M48 34Q25 23 25 8Q43 17 48 34M58 25Q50 11 63 2L58 25M36 67Q14 71 4 57L36 67M49 73Q25 67 23 49Q41 55 49 73M32 88Q27 100 11 103Q19 89 32 88M90 75Q86 59 105 48L90 75M133 53Q133 40 158 34Q150 48 133 53M113 79Q110 58 122 51Q123 65 113 79M129 89Q146 80 159 92L129 89M63 101Q43 99 44 81L63 101M77 81Q66 61 74 42Q81 56 77 81"/>
+              </svg>
+            </div>
+          </div>
+          <div class="pendant"></div>
+          <div class="cable"></div>
+        </div>
+      </div>
+    </div>
+  </template>
+  <template id="project-photos">
+    <img src="assets/project-1.jpg" alt="Кухня с деревянными фасадами и островом" width="1920" height="1280" loading="lazy">
+    <img src="assets/project-2.jpg" alt="Кухня-гостиная с обеденной зоной" width="1920" height="1280" loading="lazy">
+    <img src="assets/project-3.jpg" alt="Спальня с отделкой из натурального дерева" width="1920" height="1536" loading="lazy">
+    <img src="assets/project-4.jpg" alt="Ванная с каменной плиткой и деревянной тумбой" width="1600" height="2400" loading="lazy">
+  </template>
+  <template id="card">
+    <button type="button" class="card reveal">
+      <span class="card-media"><span class="visual"></span></span>
+      <span class="card-caption">
+        <span><strong></strong><small></small></span>
+        <span class="circle"><svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></span>
+      </span>
+    </button>
+  </template>
+</body>
+</html>

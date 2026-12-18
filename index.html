@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060608">
+  <title>Веб-дизайн, разработка и 3D-анимация</title>
+  <meta name="description" content="Лендинги для бизнеса, промо-сайты с 3D и быстрые прототипы. Живые примеры работ, сроки и стоимость.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8'/%3E%3Cpath fill='%23e4c8aa' d='M4 28 14 12H24L14 28ZM17 28 27 12H37L27 28Z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="cases/vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="cases/vendor/three.min.js"></script>
+  <script defer src="cases/vendor/gsap.min.js"></script>
+  <script defer src="cases/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body id="top" data-portfolio>
+  <svg class="symbols" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q7 7 0 14"/></symbol>
+    <symbol id="mute" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m0-6-6 6"/></symbol>
+    <symbol id="fullscreen" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 4v16M16 4v16"/></symbol>
+    <symbol id="resume" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4v16l13-8z"/></symbol>
+    <symbol id="duplicate" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H4v12h1"/></symbol>
+    <symbol id="logo" viewBox="0 0 36 20"><path fill="currentColor" d="M0 20 12 0H22L10 20ZM14 20 26 0H36L24 20Z"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a href="#top" class="brand"><svg aria-hidden="true"><use href="#logo"/></svg><span data-name></span></a>
+      <nav aria-label="Разделы"><a href="#showreel" data-reel hidden>Шоурил</a><a href="#cases">Кейсы</a><a href="#services">Услуги</a></nav>
+      <p class="status micro" data-status></p>
+      <a class="telegram" data-telegram target="_blank" rel="noopener"><span>Написать в </span>Telegram <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </header>
+  <div class="opening wrap">
+    <section class="hero" aria-labelledby="headline">
+      <div class="copy">
+        <p class="status micro" data-status></p>
+        <h1 id="headline">Сайты, которые<br>выглядят <em>дороже</em><br>конкурентов</h1>
+        <p class="lead">Лендинги под ключ, интерактивные калькуляторы, 3D-графика и моушн-анимации за 3–5 дней.</p>
+        <div class="actions">
+          <a class="btn primary" href="#cases">Смотреть кейсы <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="btn" data-telegram target="_blank" rel="noopener">Обсудить проект в Telegram <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="art">
+        <canvas aria-hidden="true"></canvas>
+        <a class="reel" href="#showreel" data-reel hidden><span class="play"></span>Смотреть шоурил <span class="micro" id="duration"></span></a>
+      </div>
+    </section>
+    <div class="rail micro"><a href="#cases"><span>↓</span> Листайте вниз</a><span>WEB DESIGN &nbsp; / &nbsp; DEVELOPMENT &nbsp; / &nbsp; MOTION</span></div>
+  </div>
+  <main class="wrap">
+    <section id="showreel" class="block" data-reel hidden>
+      <div class="heading"><span class="micro">Motion / 3D</span><h2>Шоурил</h2></div>
+      <div class="player">
+        <video src="./showreel.mp4" autoplay muted loop playsinline preload="auto" aria-label="Шоурил студии"></video>
+        <div class="controls">
+          <button id="playback" aria-label="Воспроизвести"><svg class="icon" aria-hidden="true"><use href="#resume"/></svg></button>
+          <span class="micro" id="elapsed">00:00</span>
+          <input type="range" min="0" max="1" step="0.01" value="0" aria-label="Позиция видео в секундах">
+          <button id="audio" aria-label="Включить звук"><svg class="icon" aria-hidden="true"><use href="#mute"/></svg></button>
+          <button id="expand" aria-label="На весь экран"><svg class="icon" aria-hidden="true"><use href="#fullscreen"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <section id="cases" class="block">
+      <div class="heading"><span class="micro">01 / Портфолио</span><h2>Избранные кейсы</h2></div>
+      <div class="cases">
+        <article class="case">
+          <div class="cover">
+            <img src="cases/remont/assets/hero.jpg" alt="Интерьер MONOLITH STUDIO" loading="lazy">
+            <button data-preview aria-label="Предпросмотр MONOLITH STUDIO"></button>
+          </div>
+          <div class="details">
+            <h3><span>01 //</span> MONOLITH STUDIO</h3>
+            <ul><li>Бизнес-лендинг</li><li>Калькулятор</li><li>До / После</li><li>Адаптив</li></ul>
+            <div class="links"><a href="cases/remont/index.html" target="_blank" rel="noopener">Открыть сайт ↗</a><button data-preview>Предпросмотр (ПК / Телефон)</button></div>
+          </div>
+        </article>
+        <article class="case">
+          <div class="cover">
+            <iframe src="cases/dark-landing/index.html" title="Главная MONO OBJECT 01" tabindex="-1" loading="lazy" inert></iframe>
+            <button data-preview aria-label="Предпросмотр MONO // OBJECT 01"></button>
+          </div>
+          <div class="details">
+            <h3><span>02 //</span> MONO OBJECT 01</h3>
+            <ul><li>Three.js 3D</li><li>GSAP Motion</li><li>Awwwards</li><li>60 FPS</li></ul>
+            <div class="links"><a href="cases/dark-landing/index.html" target="_blank" rel="noopener">Открыть сайт ↗</a><button data-preview>Предпросмотр (ПК / Телефон)</button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="services" class="block">
+      <div class="heading"><span class="micro">02 / Форматы работы</span><h2>Услуги и цены</h2></div>
+      <div class="services">
+        <article>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="6" width="42" height="36" rx="4"/><path d="M3 16h42M28 16v26M9 11h2m3 0h2M9 24h13m-13 6h8"/></svg>
+          <h3>Бизнес-лендинг под ключ</h3><p>Продумываю структуру, верстаю под разные экраны, подключаю калькулятор или форму и выгружаю сайт на хостинг.</p>
+          <button data-discuss><strong>от 5 000 ₽</strong><span>2–4 дня</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </article>
+        <article>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="m24 2 20 11v22L24 46 4 35V13zm0 44V24l20-11M4 13l20 11M14 8l20 11v11L14 19z"/></svg>
+          <h3>Промо-сайт с 3D и моушн-анимациями</h3><p>Показываю продукт в интерактивной сцене Three.js. Настраиваю свет, движение камеры и переходы при прокрутке с GSAP.</p>
+          <button data-discuss><strong>от 10 000 ₽</strong><span>4–6 дней</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </article>
+        <article>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="m28 3 12 8-20 30-14 3 2-13zM8 31l12 10M23 11l12 8M28 44h16"/></svg>
+          <h3>Редизайн / быстрый прототип</h3><p>Обновлю ключевые экраны сайта или соберу кликабельный прототип для проверки идеи.</p>
+          <button data-discuss><strong>от 3 000 ₽</strong><span>1–2 дня</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </article>
+      </div>
+    </section>
+    <section class="cta">
+      <p class="status micro" data-status></p>
+      <h2>Обсудим проект?</h2>
+      <a class="btn primary" data-telegram target="_blank" rel="noopener">Написать в Telegram <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <button id="copy" aria-label="Скопировать ник Telegram"><span data-handle></span><svg class="icon" aria-hidden="true"><use href="#duplicate"/></svg></button>
+      <output id="toast" aria-live="polite"></output>
+    </section>
+  </main>
+  <footer class="wrap micro"><span data-name></span><a href="#top">Наверх ↑</a></footer>
+  <dialog id="contact" aria-labelledby="contact-title">
+    <button class="close" aria-label="Закрыть"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    <h2 id="contact-title">Обсудить проект</h2>
+    <div class="contact-row"><a data-telegram data-handle target="_blank" rel="noopener"></a><button id="copy-link">Скопировать ссылку</button></div>
+    <label for="brief">Короткий бриф</label>
+    <textarea id="brief" rows="5" maxlength="850"></textarea>
+    <p>Текст откроется в Telegram как черновик. Отправьте его, когда будете готовы.</p>
+    <a id="draft" class="btn primary" target="_blank" rel="noopener">Перейти в Telegram ↗</a>
+    <output id="feedback" aria-live="polite"></output>
+  </dialog>
+  <dialog id="preview" aria-labelledby="preview-title">
+    <div class="toolbar">
+      <h2 id="preview-title"></h2>
+      <div class="modes"><button aria-pressed="true">Desktop</button><button aria-pressed="false">Mobile</button></div>
+      <button class="close" aria-label="Закрыть"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+    </div>
+    <div class="viewport"></div>
+  </dialog>
+</body>
+</html>

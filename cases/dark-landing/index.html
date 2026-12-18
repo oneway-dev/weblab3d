@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050507">
+  <title>MONO // OBJECT 01 — Аудиомоноблок</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23050507' d='M0 0H32V32H0Z'/%3E%3Cpath fill='white' d='M3 25 9 7H14L8 25ZM11 25 17 7H22L16 25ZM19 25 25 7H30L24 25Z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="../vendor/three.min.js"></script>
+  <script defer src="../vendor/gsap.min.js"></script>
+  <script defer src="../vendor/ScrollTrigger.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="mark" viewBox="0 0 40 26"><path fill="currentColor" stroke="none" d="M0 26 9 0h7L7 26zm12 0 9-26h7l-9 26zm12 0 9-26h7l-9 26z"/></symbol>
+  </svg>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#object" aria-label="MONO, в начало"><svg aria-hidden="true"><use href="#mark"/></svg>MONO <span>// 01</span></a>
+      <nav id="menu" aria-label="Разделы">
+        <a href="#object">Объект</a>
+        <a href="#tech">Технологии</a>
+        <a href="#spec">Спецификация</a>
+      </nav>
+      <div class="header-actions">
+        <span class="live micro"><i></i><span id="status">LIVE 3D&nbsp; // &nbsp;— FPS</span></span>
+        <button class="pill outline" data-order>Предзаказ <svg><use href="#arrow"/></svg></button>
+        <button class="menu-toggle" aria-label="Меню" aria-controls="menu" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="object" aria-labelledby="name">
+      <div class="wrap hero-layout">
+        <div class="intro">
+          <div class="edition micro"><span class="barcode"></span>Limited edition <b>//</b> 500 units</div>
+          <h1 id="name">
+            <span class="title-line"><span>MONO<sup>®</sup></span></span>
+            <span class="title-line"><span>OBJECT <em>01</em></span></span>
+          </h1>
+          <p>Аудиомоноблок из&nbsp;цельного алюминия с&nbsp;пространственным звуком на&nbsp;360°.</p>
+          <div class="hero-action">
+            <button class="pill primary" data-order>Оформить предзаказ <svg><use href="#arrow"/></svg></button>
+            <span class="price">49 900 ₽</span>
+          </div>
+        </div>
+        <div class="stage">
+          <div class="blueprint" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <canvas id="sculpture" tabindex="0" role="img" aria-label="Трёхмерная модель OBJECT 01. Перетащите или используйте стрелки для вращения, Home для сброса."></canvas>
+          <div class="figure micro" aria-hidden="true">Fig. 01<span></span></div>
+          <div class="axis" aria-hidden="true">
+            <svg viewBox="0 0 64 64"><path d="M30 33V10M30 33 8 45M30 33 52 45"/><circle cx="30" cy="33" r="2"/><text x="27" y="7">Y</text><text x="1" y="54">Z</text><text x="53" y="54">X</text></svg>
+          </div>
+          <div class="scale" aria-hidden="true"></div>
+          <p class="scene-error" hidden>3D-просмотр недоступен</p>
+        </div>
+        <a class="scroll-link micro" href="#tech"><span><svg viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></span>Листайте вниз</a>
+        <div class="materials" role="group" aria-label="Материал модели">
+          <button data-material="obsidian" aria-pressed="true"><i class="swatch obsidian"></i>Obsidian</button>
+          <button data-material="chrome" aria-pressed="false"><i class="swatch chrome"></i>Chrome</button>
+          <button data-material="wireframe" aria-pressed="false"><i class="swatch wireframe"></i>Wireframe</button>
+        </div>
+        <button class="reset" aria-label="Вернуть исходный ракурс" title="Вернуть исходный ракурс">
+          <svg viewBox="0 0 24 24"><path d="M4 10a8.2 8.2 0 1 1 1.4 7M4 4v6h6"/></svg>
+        </button>
+      </div>
+    </section>
+    <div class="marquee" aria-label="Milled aluminum, 64h autonomy, zero latency, spatial DSP">
+      <div aria-hidden="true"><span>Milled aluminum</span><span>64h autonomy</span><span>Zero latency</span><span>Spatial DSP</span></div>
+    </div>
+    <section class="wrap section" id="tech">
+      <div class="eyebrow micro">01 // Технологии</div>
+      <h2>Архитектура звука</h2>
+      <div class="bento">
+        <article class="card audio">
+          <div class="micro">01 // Acoustics</div>
+          <div class="equalizer" aria-hidden="true"></div>
+          <h3>Spatial DSP</h3>
+          <p>Четыре излучателя распределяют звук на 360°.</p>
+        </article>
+        <article class="card battery">
+          <div class="micro">02 // Power</div>
+          <div class="meter" aria-hidden="true"></div>
+          <h3><span data-count="64">64</span> <small>ч</small></h3>
+          <p>Воспроизведения на одном заряде.</p>
+        </article>
+        <article class="card noise">
+          <div class="micro">03 // Silence</div>
+          <div class="waves" aria-hidden="true"></div>
+          <h3>Шумоподавление</h3>
+          <button class="anc micro" role="switch" aria-checked="true" aria-label="Активное шумоподавление"><span>ANC ON</span><i></i></button>
+        </article>
+        <article class="card metal">
+          <div class="micro">04 // Structure</div>
+          <div class="lathe" aria-hidden="true"></div>
+          <h3>Алюминий 6061</h3>
+          <p>Корпус выточен из цельной заготовки.</p>
+        </article>
+        <article class="card latency">
+          <div class="micro">05 // Signal</div>
+          <svg viewBox="0 0 240 65" aria-hidden="true"><path d="M0 36h70l8-10 8 19 8-42 9 58 8-34 7 9h122"/></svg>
+          <h3><span data-count="0">0</span> <small>мс</small></h3>
+          <p>Задержка в аналоговом режиме.</p>
+        </article>
+      </div>
+    </section>
+    <section class="wrap section" id="spec">
+      <div class="eyebrow micro">02 // Engineering</div>
+      <h2>Спецификация</h2>
+      <table aria-label="Технические характеристики">
+        <tbody>
+          <tr><th scope="row">Акустическая система</th><td>4 × 45 мм, 2 пассивных радиатора</td></tr>
+          <tr><th scope="row">Выходная мощность</th><td>60 Вт RMS</td></tr>
+          <tr><th scope="row">Диапазон частот</th><td>45 Гц — 22 кГц</td></tr>
+          <tr><th scope="row">Подключение</th><td>Bluetooth 5.3, USB-C, AUX 3,5 мм</td></tr>
+          <tr><th scope="row">Автономность</th><td>До 64 ч</td></tr>
+          <tr><th scope="row">Материалы</th><td>Алюминий 6061, нержавеющая сталь</td></tr>
+          <tr><th scope="row">Габариты / Масса</th><td>248 × 218 × 106 мм / 1,8 кг</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="final">
+      <div class="wrap">
+        <div class="print" aria-hidden="true"></div>
+        <div class="eyebrow micro">03 // Limited edition</div>
+        <h2>Один из 500</h2>
+        <p>MONO // OBJECT 01 &nbsp;·&nbsp; 49 900 ₽</p>
+        <button class="pill primary" data-order>Оформить предзаказ <svg><use href="#arrow"/></svg></button>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap micro"><a class="brand" href="#object"><svg><use href="#mark"/></svg>MONO <span>// 01</span></a><span>© 2026 MONO</span><a href="#object">Наверх ↑</a></footer>
+  <dialog aria-labelledby="order-title">
+    <button class="close" aria-label="Закрыть"><svg viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></svg></button>
+    <div class="micro">MONO // OBJECT 01</div>
+    <h2 id="order-title">Предзаказ</h2>
+    <form novalidate>
+      <fieldset>
+        <legend>Отделка корпуса</legend>
+        <label><input type="radio" name="finish" value="obsidian" checked><i class="swatch obsidian"></i>Obsidian</label>
+        <label><input type="radio" name="finish" value="chrome"><i class="swatch chrome"></i>Chrome</label>
+      </fieldset>
+      <label for="contact">Электронная почта</label>
+      <input id="contact" type="email" placeholder="name@example.com" autocomplete="email" required maxlength="254" pattern=".+@.+[.].+" aria-describedby="error">
+      <div id="error" role="alert"></div>
+      <button class="pill primary">Оформить за 49 900 ₽ <svg><use href="#arrow"/></svg></button>
+      <p>Демо-режим. Без оплаты и отправки данных.</p>
+    </form>
+    <div class="success" hidden>
+      <div class="micro"></div>
+      <p>Это демонстрация. Данные не отправлены, деньги не списаны.</p>
+      <button class="pill outline" type="button">Готово</button>
+    </div>
+  </dialog>
+</body>
+</html>

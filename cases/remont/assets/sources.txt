@@ -1,0 +1,13 @@
+Фотографии для демонстрации интерьеров MONOLITH STUDIO
+Unsplash License — https://unsplash.com/license
+Pexels License — https://www.pexels.com/license/
+
+after.jpg  https://unsplash.com/photos/modern-living-room-with-minimalist-furniture-and-decor-e0oJLc5FYsg
+before.jpg  https://www.pexels.com/photo/interior-of-unfinished-building-with-white-paint-7937303/
+hero.jpg  https://unsplash.com/photos/cozy-living-room-with-neutral-tones-and-natural-light-srzKmNLovaQ
+project-1.jpg  https://unsplash.com/photos/modern-kitchen-with-wooden-cabinets-and-island-XU_ODlSO9ac
+project-2.jpg  https://unsplash.com/photos/modern-open-plan-living-room-with-kitchen-and-dining-areas-kQ7mY-ZHgmg
+project-3.jpg  https://unsplash.com/photos/minimalist-bedroom-with-a-neatly-made-bed-uhQHGyLungI
+project-4.jpg  https://unsplash.com/photos/modern-bathroom-with-stone-tiles-and-wooden-vanity-9OKuf13OidA
+
+До и после — примеры разных помещений. Фото не документируют работы студии.
